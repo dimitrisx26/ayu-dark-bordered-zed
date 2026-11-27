@@ -1,0 +1,6 @@
+id = "ayu-dark-bordered"
+name = "Ayu Dark Bordered"
+version = "0.1.0"
+schema_version = 1
+authors = ["Dimitris Xynos"]
+description = "Ayu Dark Bordered from VS Code (ayu-theme/vscode-ayu), ported to Zed."
